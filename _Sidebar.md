@@ -19,5 +19,6 @@
 
 **Project**
 - [FAQ](FAQ)
+- [Licensing](Licensing)
 - [Releases](https://github.com/pq-cybarg/tetherand/releases)
 - [Source](https://github.com/pq-cybarg/tetherand)
